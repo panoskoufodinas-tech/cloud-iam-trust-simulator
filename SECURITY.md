@@ -1,48 +1,16 @@
 # Security Policy
 
-## Responsible Disclosure
+### Responsible Disclosure
+As a White Hat security research project, we are committed to the principles of coordinated and responsible disclosure. **IPPI (Identity Privilege Path Identification)** is a methodology designed to improve cloud security posture through structural analysis. 
 
-This repository is a **static reasoning and simulation framework** intended
-for educational, architectural, and defensive security research purposes only.
+If you identify a functional security vulnerability or a systemic architectural flaw in a cloud environment using the IPPI framework, please prioritize reporting it directly to the affected vendor's official channels (e.g., Google Vulnerability Reward Program).
 
-It does **NOT**:
-- Execute network requests
-- Interact with cloud metadata services
-- Generate or request access tokens
-- Perform exploitation, bypassing, or live testing
+### Ethics and Compliance
+The IPPI project operates under a strict "Logic-over-Exploitation" philosophy to ensure full compliance with vendor terms of service (ToS) and legal standards:
 
-## Research Scope
+* **Static Analysis Only**: This tool is designed exclusively for read-only IAM reasoning and path discovery.
+* **Zero-Exploit Policy**: This repository does not contain, nor will it ever host, functional exploit code.
+* **Deterministic Safety**: All discovery logic is based on Logic 0.3 principles, ensuring that findings are verifiable and safe for production-level audits.
 
-The purpose of this project is to:
-- Model **identity trust transitivity**
-- Analyze **implicit trust relationships**
-- Reason about **confused deputy risks**
-- Support **non-executable security proofs**
-
-All logic is intentionally abstracted and non-operational.
-
-## Vulnerability Reporting
-
-If you discover a **real-world vulnerability** in Google Cloud or any other
-platform by applying the reasoning models or concepts described here:
-
-1. **DO NOT** attempt to exploit or operationalize the issue
-2. **DO NOT** use this repository as an exploit development base
-3. **DO** report the finding directly to the appropriate vendor
-
-For Google Cloud, please report via:
-https://bughunters.google.com
-
-## Ethical Statement
-
-This project is developed under a **White Hat security philosophy**.
-The author explicitly discourages misuse, weaponization, or unethical behavior.
-
-The goal is to improve cloud security design by making
-identity boundaries and trust assumptions visible and understandable.
-
----
-
-**If you are a security engineer, researcher, or reviewer:**
-This repository exists to explain *why* a design may be risky —
-not *how* to break it.
+### Reporting Security Issues in this Tool
+If you find a security issue or bug within the IPPI code itself, please open an issue on the GitHub repository or contact the author at **panoskoufodinas-tech**.
